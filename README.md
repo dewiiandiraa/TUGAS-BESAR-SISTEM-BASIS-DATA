@@ -55,31 +55,11 @@ Database dirancang untuk mengelola data **barang**, **transaksi pembelian**, dan
 
 ## 🗺️ Rancangan Database (ERD)
 
-```mermaid
-erDiagram
-    PEMBELIAN ||--|{ DETAIL_PEMBELIAN : memiliki
-    BARANG ||--|{ DETAIL_PEMBELIAN : dibeli
+<div align="center">
+    
+<img width="793" height="275" alt="ERD_Tokoh_Sejahterah_Bersama" src="https://github.com/user-attachments/assets/fc9c2bee-1884-48d1-bdbe-86d1097020ed" />
 
-    PEMBELIAN {
-        varchar(10) id_pembelian PK
-        date tanggal_pembelian
-    }
-
-    BARANG {
-        varchar(10) id_barang PK
-        varchar(100) nama_barang
-    }
-
-    DETAIL_PEMBELIAN {
-        int id_detail PK
-        varchar(10) id_pembelian FK
-        varchar(10) id_barang FK
-        int jumlah
-        varchar(20) satuan
-        decimal(12_2) harga
-        decimal(12_2) total_harga
-    }
-```
+</div>
 
 ### 🔗 Relasi Antartabel
 
@@ -207,12 +187,6 @@ GROUP BY b.nama_barang;
 ```
 
 </details>
-
----
-
-## 📸 Dokumentasi
-
-![ERD Toko Sejahtera Bersama](docs/erd.png)
 
 ---
 
